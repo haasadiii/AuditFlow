@@ -1,0 +1,16 @@
+[
+  {
+    "file": "over250payments2024.csv",
+    "sha256": "e0d410be0af267ec26aadbd0cf7f966b96e81120d940ea16bec4baff248c347e",
+    "rows": 63095,
+    "signed_minor": 26807002236,
+    "controls": "PASS"
+  },
+  {
+    "file": "over250payments2025.csv",
+    "sha256": "b1d5eadcf32c0f072d959b5eee2c3e3ff964400b0291c2b43fc05c31c11a69f4",
+    "rows": 68369,
+    "signed_minor": 29553135035,
+    "controls": "PASS"
+  }
+]

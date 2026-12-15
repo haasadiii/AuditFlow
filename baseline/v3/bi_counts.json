@@ -1,0 +1,15 @@
+{
+  "DimSupplier": 3189,
+  "DimCategory": 258,
+  "DimDate": 731,
+  "DimTest": 14,
+  "FactTransaction": 131464,
+  "FactException": 298825,
+  "FactReconciliation": 9,
+  "FactMonth": 24,
+  "FactPeriodException": 0,
+  "PopulationControls": 10,
+  "FactAnnual": 2,
+  "FactAnnualSupplier": 4913,
+  "RepeatedReferences": 34228
+}

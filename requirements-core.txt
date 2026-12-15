@@ -1,0 +1,8 @@
+# Tested with Python 3.13.5. SQLite is in the standard library.
+pandas==2.2.3
+numpy==2.3.5
+rapidfuzz==3.14.3
+openpyxl==3.1.5
+pytest==9.0.2
+plotly==6.5.2
+reportlab==4.4.9

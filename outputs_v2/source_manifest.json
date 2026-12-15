@@ -1,0 +1,11 @@
+{
+  "source": "wigan_excerpt.csv",
+  "sha256": "1d53376eac21f8d120ab20bc452ed2fa8d837642abbb29c28deb559f5013bd4a",
+  "source_rows": 40,
+  "scope": "Nonrandom published Wigan excerpt",
+  "published_scope_certified": false,
+  "source_record_definition": "Published source line reference",
+  "signed_minor": 14083971,
+  "positive_minor": 14083971,
+  "negative_minor": 0
+}

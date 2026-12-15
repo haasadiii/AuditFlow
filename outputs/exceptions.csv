@@ -1,0 +1,21 @@
+finding_id,transaction_id,test_id,evidence,source_line,amount_gbp,supplier,risk_category,score,severity,review_status,recommended_followup,reviewer_comments,resolution_status
+F000001,1d53376eac21-0000001,T01,Repeated published fields; validate original invoices,7195,6384.0,PROSPERO GROUP LTD,Occurrence,85,High,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000002,1d53376eac21-0000001,T06,13.83% of eligible positive extract value,7195,6384.0,PROSPERO GROUP LTD,Occurrence,65,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000003,1d53376eac21-0000001,T10,3 lines on date,7195,6384.0,PROSPERO GROUP LTD,Occurrence,60,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000004,1d53376eac21-0000002,T01,Repeated published fields; validate original invoices,7197,6384.0,PROSPERO GROUP LTD,Occurrence,85,High,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000005,1d53376eac21-0000002,T06,13.83% of eligible positive extract value,7197,6384.0,PROSPERO GROUP LTD,Occurrence,65,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000006,1d53376eac21-0000002,T10,3 lines on date,7197,6384.0,PROSPERO GROUP LTD,Occurrence,60,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000007,1d53376eac21-0000003,T06,13.83% of eligible positive extract value,7198,6703.2,PROSPERO GROUP LTD,Occurrence,60,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000008,1d53376eac21-0000003,T10,3 lines on date,7198,6703.2,PROSPERO GROUP LTD,Occurrence,55,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000009,1d53376eac21-0000005,T13,Group total GBP 5977.60,7212,2777.6,CONSERVATION CONTRACTS NORTH WEST LTD,Occurrence,40,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000010,1d53376eac21-0000006,T13,Group total GBP 5977.60,7213,3200.0,CONSERVATION CONTRACTS NORTH WEST LTD,Occurrence,40,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000011,1d53376eac21-0000017,T12,2 distinct categories,7225,590.72,POOLES DOMESTICS,Classification,25,Low,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000012,1d53376eac21-0000025,T06,13.06% of eligible positive extract value,7233,18394.24,AON UK LTD,Occurrence,60,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000013,1d53376eac21-0000025,T08,Upper IQR fence GBP 9706.06,7233,18394.24,AON UK LTD,Accuracy,60,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000014,1d53376eac21-0000027,T06,19.81% of eligible positive extract value,7235,27900.0,PROACTIVE CARE MANCHESTER LIMITED,Occurrence,60,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000015,1d53376eac21-0000027,T08,Upper IQR fence GBP 9706.06,7235,27900.0,PROACTIVE CARE MANCHESTER LIMITED,Accuracy,60,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000016,1d53376eac21-0000032,T05,Illustrative near-threshold amount,7241,4520.25,POSITIVE ENERGY LTD,Occurrence,35,Low,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000017,1d53376eac21-0000034,T12,2 distinct categories,7243,615.72,POOLES DOMESTICS,Classification,25,Low,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000018,1d53376eac21-0000037,T13,Group total GBP 5767.00,7246,1150.0,AIDAPT BATHROOMS LTD,Occurrence,40,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000019,1d53376eac21-0000038,T05,Illustrative near-threshold amount,7247,4617.0,AIDAPT BATHROOMS LTD,Occurrence,40,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved
+F000020,1d53376eac21-0000038,T13,Group total GBP 5767.00,7247,4617.0,AIDAPT BATHROOMS LTD,Occurrence,45,Medium,Open,"Inspect source invoice, ledger and approval evidence",,Unresolved

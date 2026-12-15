@@ -1,0 +1,1 @@
+SELECT month, coverage, rows, signed_minor, positive_minor, credit_minor, lag(positive_minor) OVER (ORDER BY month) AS previous_positive_minor, positive_change_pct, signed_ytd_minor FROM monthly ORDER BY month;

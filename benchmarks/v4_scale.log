@@ -1,0 +1,10 @@
+                           scope  rows version  etl_seconds  audit_median_seconds       audit_trials_seconds  unique_pairs  fuzzy_comparisons
+              Real Wigan excerpt    40      V1     0.008746              0.064215 0.064215|0.058504|0.065377            20                NaN
+              Real Wigan excerpt    40      V2     0.008746              0.037335 0.037335|0.035361|0.038442            20               36.0
+        Synthetic QA stress only   100      V1     0.005856              0.146497 0.229351|0.146497|0.122788           428                NaN
+        Synthetic QA stress only   100      V2     0.005856              0.037943 0.039269|0.037943|0.035201           428                0.0
+        Synthetic QA stress only  1000      V2     0.015046              0.056407 0.074610|0.056407|0.052322          5286                0.0
+        Synthetic QA stress only 10000      V2     0.065315              0.267811 0.287230|0.267811|0.216393         52856                0.0
+        Synthetic QA stress only 50000      V2     0.264463              1.068683 1.194415|1.062972|1.068683        264286                0.0
+Synthetic QA distinct names only 10000      V2     0.063881              0.383100 0.357455|0.383100|0.404932         10510           199790.0
+Linux-6.18.64-x86_64-with-glibc2.41

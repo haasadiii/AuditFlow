@@ -1,0 +1,18 @@
+flowchart TD
+  A[Immutable original CSV and manifest] --> B[Input Data + Record ID + Select]
+  B --> C[Formula / quality filters]
+  C --> D[Population controls]
+  C --> E[Grouped exact and window duplicates]
+  C --> F[Bounded fuzzy supplier candidates]
+  C --> G[Summarize / other financial screens]
+  C --> H[Calendar spine + coverage gate]
+  E --> I[Union + unique transaction/test + score]
+  F --> I
+  G --> I
+  H --> I
+  H --> J[Separate period evidence]
+  D --> K[Output Data and control checks]
+  I --> K
+  J --> K
+  L[Synthetic bank / GL] --> M[Unique indexed matching and bounded splits]
+  M --> K

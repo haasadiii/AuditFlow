@@ -1,0 +1,3 @@
+# Executed V3.1 release results
+
+Open `dashboard.html` in a modern browser for an aggregate-only interactive demonstration. The small JSON/CSV files here are actual output snapshots from the default calibration run. The full union evidence, targeted and legacy High queues, witness table and reference integrity register are intentionally excluded and regenerated with `python run_v31.py` after the original V3 pipeline. All row-level outputs remain local. See `../docs/reproduce.md` and `../docs/version_31.md`. Dashboard test log: `../benchmarks/dashboard_v31.txt`. Timings reflect one measured overlay run, not the full V3 pipeline or manual savings.

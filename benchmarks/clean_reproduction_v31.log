@@ -1,0 +1,102 @@
+[
+  {
+    "file": "over250payments2024.csv",
+    "sha256": "e0d410be0af267ec26aadbd0cf7f966b96e81120d940ea16bec4baff248c347e",
+    "rows": 63095,
+    "signed_minor": 26807002236,
+    "controls": "PASS"
+  },
+  {
+    "file": "over250payments2025.csv",
+    "sha256": "b1d5eadcf32c0f072d959b5eee2c3e3ff964400b0291c2b43fc05c31c11a69f4",
+    "rows": 68369,
+    "signed_minor": 29553135035,
+    "controls": "PASS"
+  }
+]
+ingestion_seconds 1.893745
+transformation_seconds 1.016623
+audit_seconds 15.004506
+csv_export_seconds 3.382999
+sql_seconds 4.564872
+{
+  "version": "3.0",
+  "source": "Two uploaded York annual CSVs",
+  "scope": "Two supplied published >GBP250 financial-year files; external completeness not certified",
+  "published_scope_certified": false,
+  "observed_file_controls_pass": true,
+  "backend": "sqlite",
+  "rows": 131464,
+  "valid_rows": 131464,
+  "invalid_rows": 0,
+  "numeric_rows": 131464,
+  "signed_minor": 56360137271,
+  "positive_minor": 58507427563,
+  "negative_minor": -2147290292,
+  "eligible_positive_minor": 58507427563,
+  "findings": 298825,
+  "flagged_rows": 120772,
+  "tests_executed": 13,
+  "period_review_candidates": 0,
+  "bank_minor": 107001,
+  "gl_minor": 91000,
+  "bank_gl_difference_minor": 16001,
+  "recon_unallocated_variance_minor": 0,
+  "repeated_reference_rows": 34228,
+  "python": "3.13.5",
+  "pandas": "2.2.3",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "times": {
+    "ingestion_seconds": 1.893745,
+    "transformation_seconds": 1.016623,
+    "audit_seconds": 15.004506,
+    "csv_export_seconds": 3.382999,
+    "sql_seconds": 4.564872
+  },
+  "total_seconds": 25.885821,
+  "fuzzy_comparisons": 94282,
+  "fuzzy_names": 3189,
+  "fuzzy_window": 20
+}
+(1592, 1592)
+{'DimSupplier': 3189, 'DimCategory': 258, 'DimDate': 731, 'DimTest': 14, 'FactTransaction': 131464, 'FactException': 298825, 'FactReconciliation': 9, 'FactMonth': 24, 'FactPeriodException': 0, 'PopulationControls': 10, 'FactAnnual': 2, 'FactAnnualSupplier': 4913, 'RepeatedReferences': 34228}
+{
+  "rows": 131464,
+  "signed_minor": 56360137271,
+  "original_pairs": 298825,
+  "original_flagged_rows": 120772,
+  "targeted_pairs": 56650,
+  "targeted_rows": 51677,
+  "original_targeted_overlap": 51585,
+  "original_only_rows": 69187,
+  "new_targeted_rows": 92,
+  "context_pairs": 242796,
+  "all_evidence_pairs": 299446,
+  "all_evidence_rows": 120864,
+  "reference_conflict_rows": 34228,
+  "reference_conflict_groups": 17114,
+  "reference_conflict_distinct_supplier_groups": 16978,
+  "reference_overlap_targeted": 13593,
+  "reference_or_targeted_rows": 72312,
+  "p1_rows": 876,
+  "p2_rows": 50801,
+  "p1_signed_minor": 1246907754,
+  "p2_signed_minor": 28304090456,
+  "targeted_signed_minor": 29550998210,
+  "version": "3.1",
+  "scope": "Same two V3 supplied real published files; no external completeness attestation",
+  "posting_units": 131464,
+  "coherent_multi_line_units": 0,
+  "duplicate_candidate_units": 42003,
+  "duplicate_candidate_units_with_conflict": 11350,
+  "old_high_pairs": 1592,
+  "old_high_pairs_targeted": 1380,
+  "read_validation_seconds": 2.246504,
+  "calibration_seconds": 14.870734,
+  "total_seconds": 22.105541
+}
+/mnt/data/v31_clean/auditflow/release/dashboard.html
+........................................................................ [ 97%]
+..                                                                       [100%]
+74 passed in 12.47s
+CLEAN_REPRODUCTION_PASS

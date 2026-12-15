@@ -1,0 +1,3 @@
+# Frozen V3.0 baseline
+
+These small files are byte-for-byte copies of the original V3 generated summary, provenance, controls, test matrix, annual/monthly results, BI counts and distinct priority exposure, plus the original pytest log. `fingerprints.json` was added in V3.1 to freeze the canonical selected transaction fields and original finding IDs/evidence/severity/score/test keys. The full V3 archive was retained separately; source data and large generated results are intentionally not distributed in this lightweight release. Reproduce from the exact source files (see `../../docs/reproduce.md`). The baseline contains real published transaction analytics and the explicitly synthetic bank/GL control summary, not a claim of audit assurance.

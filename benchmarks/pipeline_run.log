@@ -1,0 +1,4 @@
+2026-12-14 20:15:19,160 INFO ingestion_seconds 0.007570s
+2026-12-14 20:15:19,184 INFO transformation_seconds 0.023861s
+2026-12-14 20:15:19,304 INFO testing_seconds 0.119964s
+2026-12-14 20:15:19,419 INFO reporting_seconds 0.115431s

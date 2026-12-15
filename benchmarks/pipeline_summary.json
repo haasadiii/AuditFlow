@@ -1,0 +1,29 @@
+{
+  "source": "wigan_excerpt.csv",
+  "sha256": "1d53376eac21f8d120ab20bc452ed2fa8d837642abbb29c28deb559f5013bd4a",
+  "backend": "sqlite",
+  "rows": 40,
+  "valid_rows": 40,
+  "invalid_rows": 0,
+  "numeric_rows": 40,
+  "signed_minor": 14083971,
+  "eligible_positive_minor": 14083971,
+  "findings": 20,
+  "flagged_rows": 12,
+  "tests_executed": 12,
+  "bank_minor": 107001,
+  "gl_minor": 91000,
+  "bank_gl_difference_minor": 16001,
+  "scope": "Nonrandom published extract",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "",
+  "pandas": "2.2.3",
+  "times": {
+    "ingestion_seconds": 0.00757,
+    "transformation_seconds": 0.023861,
+    "testing_seconds": 0.119964,
+    "reporting_seconds": 0.115431
+  },
+  "total_seconds": 0.270343
+}

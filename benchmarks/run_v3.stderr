@@ -1,0 +1,5 @@
+ingestion_seconds 3.38694
+transformation_seconds 1.618809
+audit_seconds 25.434122
+csv_export_seconds 5.893266
+sql_seconds 8.872087

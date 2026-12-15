@@ -1,0 +1,6 @@
+2026-12-14 | York 2024/25 catalogue: verified published metadata, licence, 13 fields, 12.8 MiB, 26 March 2026. Direct original CSV attempted via curl (DNS resolution failed), container download (failed), and web source link (not accessible). JSON datastore link also inaccessible. No raw bytes obtained; source count/amount/checksum cannot be validated.
+2026-12-14 | York 2025/26 catalogue: verified published metadata, licence, 13 fields, 13.7 MiB, 10 April 2026. Direct original CSV attempted below.
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: data.yorkopendata.org
+HTTP 000; bytes 0

@@ -1,0 +1,11 @@
+{
+  "original_v3_code_and_workflow_files_verified_unchanged": 57,
+  "missing_original_code_files": [],
+  "changed_original_code_files": [],
+  "frozen_v3_baseline_files_byte_identical": 9,
+  "clean_checkout_all_non_timing_summary_fields_equal": true,
+  "clean_checkout_comparison_and_routing_csv_byte_identical": true,
+  "clean_checkout_test_result": "74 passed in 12.47s",
+  "original_source_hashes_verified": true,
+  "native_streamlit_duckdb_powerbi_alteryx_excel_recalculation_verified": false
+}

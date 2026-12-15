@@ -1,0 +1,12 @@
+# Data dictionary
+Raw excerpt: `source_line` extraction line; `supplier` original beneficiary; `date` publisher date DD/MM/YYYY (not independently established as settlement date); `category` published expenditure description; `amount` signed decimal GBP net of VAT per publisher metadata; `currency` GBP added by adapter.
+
+Transactions: `transaction_id` hash prefix and row ordinal; `source_record` ordinal in local CSV; `source_sha256` full local file SHA256; `source_line` source locator; `supplier_raw`, `category_raw`, `date_raw`, `amount_raw` original adapter fields; `supplier` uppercase token-normalized name (not verified supplier ID); `category` trimmed description; `date` parsed ISO date; `currency` normalized ISO code; `amount_minor` signed integer pence after configured conversion; `amount_gbp` display decimal; `month` observed YYYY-MM; `invalid` mandatory field, redacted identity or currency problem. For York adapter `publisher_transaction_no` is preserved, not treated as unique. Original date strings preserved in original York CSV.
+
+Exceptions: `finding_id` sequential run-specific key; `transaction_id` links to population; `test_id` rule; `evidence` rule-specific reason; `source_line` original extraction locator; `amount_gbp` transaction value, NOT loss; `supplier` normalized name; `risk_category` relevant assertion; `score` heuristic 0–100; `severity` threshold band; `review_status`, `recommended_followup`, `reviewer_comments`, `resolution_status` manual review fields. One row per transaction/test; summing amounts across exception rows double counts.
+
+Test matrix: test_id, name, assertion, method, threshold_config, expected, status, exceptions (pair count), base_priority, evidence_reference, limitation. Executed means rule ran, not audit pass.
+
+Synthetic bank and GL: id unique record, date ISO, minor signed pence, reference fictional grouping key. Reconciliation: match_type, bank_ids and gl_ids pipe-delimited members, bank_minor, gl_minor, difference_minor = bank minus GL. `synthetic_gl_duplicates` lists repeated published fixture attributes, not duplicate IDs.
+
+Supplier table: supplier, positive_minor, lines, share denominator is eligible positive value. SQL result datasets mirror query names. Summary JSON includes count, signed minor-unit totals, scope, hashes, backend and wall-clock stage metrics. Power BI fact/dimension keys are local surrogate keys, not stable supplier identities.

@@ -1,0 +1,12 @@
+{
+  "DimSupplier": 32,
+  "DimCategory": 19,
+  "DimDate": 31,
+  "DimTest": 14,
+  "FactTransaction": 40,
+  "FactException": 20,
+  "FactReconciliation": 9,
+  "FactMonth": 1,
+  "FactPeriodException": 0,
+  "PopulationControls": 4
+}

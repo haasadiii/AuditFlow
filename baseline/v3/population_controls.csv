@@ -1,0 +1,11 @@
+source_file,control,source,processed,difference
+over250payments2024.csv,Rows,63095,63095,0
+over250payments2024.csv,Signed pence,26807002236,26807002236,0
+over250payments2024.csv,Positive pence,27525933408,27525933408,0
+over250payments2024.csv,Credit pence,-718931172,-718931172,0
+over250payments2024.csv,Absolute pence,28244864580,28244864580,0
+over250payments2025.csv,Rows,68369,68369,0
+over250payments2025.csv,Signed pence,29553135035,29553135035,0
+over250payments2025.csv,Positive pence,30981494155,30981494155,0
+over250payments2025.csv,Credit pence,-1428359120,-1428359120,0
+over250payments2025.csv,Absolute pence,32409853275,32409853275,0

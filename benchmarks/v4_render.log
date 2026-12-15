@@ -1,0 +1,1 @@
+PASS: actual UI rendered via test-only Workspace bridge; upload, mapping, run, search, evidence, review, sampling, risk, actual baseline. Native network navigation blocked; download tested by HTTP integration separately.

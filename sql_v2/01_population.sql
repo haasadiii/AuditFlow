@@ -1,0 +1,1 @@
+SELECT count(*) AS rows, sum(amount_minor) AS signed_minor, sum(CASE WHEN amount_minor>0 THEN amount_minor ELSE 0 END) AS positive_minor, sum(CASE WHEN amount_minor<0 THEN amount_minor ELSE 0 END) AS credit_minor FROM transactions;

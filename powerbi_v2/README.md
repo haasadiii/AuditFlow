@@ -1,0 +1,15 @@
+# AuditFlow 2.0 | Power BI build guide (native execution pending)
+
+Run `python -m v2.bi_export --out outputs_v2 --dest powerbi_v2/data` (or use your annual output folder and a different destination). Python export validates counts, signed minor-unit totals, dimension relationships and exception uniqueness. This is a CSV model, not PBIX/PBIP. Power BI Desktop must be used for native validation.
+
+## Model and grain
+- FactTransaction: one source row, unique transaction_id. Amount_minor is signed integer GBP pence; do not aggregate amount from the exception table.
+- FactException: one transaction_id/test_id; finding_id unique. Keep review status as imported snapshot. DimSupplier, DimCategory, DimDate each have 1:* single-direction relationships to both facts. DimTest[test_id] 1:* to FactException. No fact-to-fact relationship or bidirectional filtering.
+- DimDate: every calendar day between declared fiscal bounds (or observed extent), plus unknown key 0. Unknown date is blank; do not mark this table as a native date table until unknown row is handled separately or a contiguous valid date table is created. Key YYYYMMDD integer. DimSupplier and DimCategory keys integer. Refresh all facts and dimensions together; surrogate keys are run-local.
+- FactMonth: one month; contains coverage and nullable comparisons; keep disconnected or introduce DimMonth and a carefully controlled date dimension relationship. FactPeriodException: separate month/test grain; avoid adding its count to transaction exceptions. PopulationControls and FactReconciliation disconnected (the latter entirely synthetic). Do not combine actual and synthetic values.
+
+## Build
+1. In Power Query create text parameter RootFolder pointing to absolute `powerbi_v2/data`. Paste `LoadCsv.pq` as function. Create each table using `queries.pq` (separate queries). Set remaining numeric types explicitly, especially integer cents and nullable percentages; missing period rows must remain null.
+2. Close & Apply; define relationships above. Add measures from `measures.dax` separately; review denominator context. Test filters affect findings, not loaded transaction counts. Show period coverage as label.
+3. Pages: Executive (rows, signed GBP, distinct flagged, invalid, checks); AP (concentration, category); Calendar (signed/positive/credits and coverage; period exception table, zero vs missing); Evidence (test, priority, source hash, ID, evidence, raw row reference); Reconciliation (separate synthetic page; allocated variance and unmatched items). Disable implicit sum of exception amounts. Use transaction ID for drill-through and source hash plus record ordinal to retrieve the raw file.
+4. Check no filters: 40 rows, GBP 140,839.71 signed, 20 transaction-test findings, 12 distinct flagged, 12 rules executed, 0 period candidates. The one observed month is not certified. Reconciliation GBP 160.01 difference, 0 unallocated. Check filter on T01 returns 2 findings, not a change to loaded rows. Compare other imports with the corresponding summary.json, not baseline constants. Capture native refresh, model and DAX validation evidence before claiming Power BI execution.

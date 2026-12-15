@@ -1,0 +1,1 @@
+WITH supplier AS (SELECT supplier,SUM(amount_minor) AS spend_minor FROM transactions WHERE invalid=0 AND amount_minor>0 GROUP BY supplier) SELECT *, 1.0*spend_minor/SUM(spend_minor) OVER () AS share, DENSE_RANK() OVER (ORDER BY spend_minor DESC) AS supplier_rank FROM supplier ORDER BY supplier_rank,supplier;

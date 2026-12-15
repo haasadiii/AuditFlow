@@ -1,0 +1,12 @@
+fiscal_year,route,reference_integrity,rows,signed_minor
+2024,Context only,False,15075,6535725098
+2024,Context only,True,17794,6543934858
+2024,No rule signal,False,2257,62334527
+2024,No rule signal,True,2841,48650508
+2024,P1,False,214,505404116
+2024,P2,False,11321,6033908963
+2024,P2,True,13593,7077044166
+2025,Context only,False,36318,14123683637
+2025,No rule signal,False,5502,-505189567
+2025,P1,False,662,741503638
+2025,P2,False,25887,15193137327

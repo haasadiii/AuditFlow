@@ -1,0 +1,13 @@
+name: AuditFlow offline QA
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements-core.txt
+      - run: python -m pytest -q tests/test_v4.py -k 'not real_controls'
+# Full 99-test real-data suite requires the exact local snapshots and regeneration; not fetched by public CI.

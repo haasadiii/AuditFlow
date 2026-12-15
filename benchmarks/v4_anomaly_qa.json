@@ -1,0 +1,27 @@
+{
+  "origin": "SYNTHETIC QA ONLY",
+  "seed": 42,
+  "records": 1000,
+  "injected": 10,
+  "scenario": "Ten extreme high values in bounded uniform ordinary amounts; intentionally easy, no external validity",
+  "metrics": {
+    "T08": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "tn": 990,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "A01": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "tn": 990,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0
+    }
+  }
+}

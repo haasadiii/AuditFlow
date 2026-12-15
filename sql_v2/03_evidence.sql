@@ -1,0 +1,1 @@
+SELECT e.finding_id,e.test_id,e.severity,t.transaction_id,t.source_line,t.source_sha256,t.amount_raw,t.date_raw,e.evidence FROM exceptions e JOIN transactions t ON e.transaction_id=t.transaction_id ORDER BY e.finding_id;

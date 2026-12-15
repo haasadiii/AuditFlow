@@ -1,0 +1,1 @@
+{"base_currency":"GBP","fx_rates":{"GBP":1},"round_gbp":1000,"threshold_gbp":5000,"threshold_band":0.1,"concentration":0.1,"duplicate_days":7,"fuzzy_score":90,"outlier_iqr":1.5,"daily_frequency":3,"period_change":0.5,"min_months":3,"min_class_count":2,"split_threshold":5000,"risk_high":70,"risk_medium":40}

@@ -1,0 +1,1 @@
+Power BI CSV facts: 40 rows, 14083971p, 20 findings, 12 flagged transaction IDs; referential check passed. Workbook: 13 sheets, SUMIFS control formula present; Excel recalculation not performed. Both PDFs rendered and visually inspected; 2 pages each.

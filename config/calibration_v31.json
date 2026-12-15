@@ -1,0 +1,15 @@
+{
+  "duplicate_days": 7,
+  "frequency_min_active_days": 20,
+  "frequency_min_distinct_postings": 10,
+  "frequency_iqr_multiplier": 3.0,
+  "classification_min_postings": 30,
+  "classification_max_count": 2,
+  "classification_max_share": 0.01,
+  "outlier_min_peer_rows": 30,
+  "outlier_iqr_multiplier": 3.0,
+  "outlier_min_gbp": 5000,
+  "split_threshold_gbp": 5000,
+  "split_near_band": 0.10,
+  "priority_value_gbp": 5000
+}

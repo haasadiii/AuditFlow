@@ -1,0 +1,1 @@
+WITH yearly AS (SELECT fiscal_year, COUNT(*) AS rows, SUM(amount_minor) AS signed_minor, SUM(CASE WHEN amount_minor>0 THEN amount_minor ELSE 0 END) AS positive_minor FROM transactions GROUP BY fiscal_year) SELECT *, LAG(signed_minor) OVER (ORDER BY fiscal_year) AS previous_signed_minor FROM yearly ORDER BY fiscal_year;

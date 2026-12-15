@@ -1,0 +1,1 @@
+WITH repeats AS (SELECT *, COUNT(*) OVER (PARTITION BY supplier_raw,date_raw,category_raw,amount_raw,currency) AS repeat_count FROM transactions WHERE invalid=0) SELECT transaction_id, repeat_count FROM repeats WHERE repeat_count>1 ORDER BY transaction_id;

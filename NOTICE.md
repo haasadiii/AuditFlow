@@ -1,0 +1,9 @@
+# Data attribution and code licence status
+
+Contains public sector information from City of York Council, [All Payments to Suppliers](https://data.yorkopendata.org/dataset/all-payments-to-suppliers), licensed under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/). The original FY2024/25 and FY2025/26 CSV snapshots are user-supplied and their exact hashes and resource URLs are frozen in `baseline/v3/source_manifest.json`. This release distributes only aggregate York results and code; acquisition is local and fail-closed. No affiliation, endorsement, confirmation of invoice validity or assurance implied.
+
+The small V1 Wigan regression extract contains public sector information from Wigan Council, licensed under the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/). See historical source register `docs/provenance.md` for the public report and extraction limitation; independently review that extract before publication. Synthetic fixtures are fictional and not included in real expenditure figures.
+
+Code is an independent AI-assisted portfolio project by Hamid Asadi. No code licence has been selected by the author; this notice is not an open-source code licence. Select an appropriate code licence and review source/data attribution before publishing. Third-party Python packages retain their own licences. No third-party executable binaries bundled. No KPMG commissioning, endorsement or formal audit assurance claimed.
+
+V4 addendum: MIT is selected for author-owned software per requested release packaging; confirm ownership and authority before actual publication. Earlier no-licence statement applies to frozen V3.1 only. MIT does not override source-data OGL or third-party licences. Full local distribution includes the two verified York CSVs and derived evidence; public release retains aggregate evidence only.

@@ -1,0 +1,17 @@
+{
+  "processor": "AMD EPYC 9V74 80-Core Processor",
+  "python": "3.13.5",
+  "pandas": "2.2.3",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "workload_rows": 131464,
+  "trials": 1,
+  "scope": "Measured core pipeline; excludes BI, tests, workbook, PDF",
+  "stage_seconds": {
+    "ingestion_seconds": 3.38694,
+    "transformation_seconds": 1.618809,
+    "audit_seconds": 25.434122,
+    "csv_export_seconds": 5.893266,
+    "sql_seconds": 8.872087
+  },
+  "total_seconds": 45.255318
+}

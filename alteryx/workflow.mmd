@@ -1,0 +1,15 @@
+flowchart LR
+ A[Input Data] --> B[Record ID + Select] --> C[Data Cleansing] --> D[Formula + validation] --> E{Filter valid?}
+ E -->|No| F[T09]
+ E -->|Yes| G[Unique + Join]
+ E -->|Yes| H[Fuzzy Match]
+ E -->|Yes| I[Summarize + Formula]
+ I --> J[Multi-Row Formula]
+ F --> K[Union + Unique findings]
+ G --> K
+ H --> K
+ I --> K
+ J --> K
+ K --> L[Risk formula + Output Data]
+ D --> M[Population control + Output Data]
+ N[Synthetic bank / GL] --> O[Join + candidate filter] --> P[Anti-join consumed IDs] --> Q[Summarize + Output Data]

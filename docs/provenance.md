@@ -1,0 +1,21 @@
+# Source register and selection | verified 14 December 2026
+
+> Historical document: records the earlier release at its execution date. For the current lightweight package, see [V3.1 methodology](version_31.md) and [reproduction instructions](reproduce.md). Prior full-archive output statements are historical.
+
+| Source | Relevance / scope | Licence & availability | Decision |
+|---|---|---|---|
+| City of York Council, [All Payments to Suppliers](https://data.yorkopendata.org/dataset/all-payments-to-suppliers), [2025/26 resource](https://data.yorkopendata.org/dataset/all-payments-to-suppliers/resource/87260305-e43a-40a4-866e-ef5e050a3426) | Annual transaction-line CSV over GBP 250; references, creditor, categories; date is system input date, negatives credits/corrections, amounts exclude VAT | OGL 2.0; resource created 6 Aug 2025, updated 10 Apr 2026, 13.7 MiB per catalogue; download and API blocked here | Preferred full dataset, acquisition adapter supplied but unvalidated against actual file |
+| Wigan Council, [Spending and finance data](https://www.wigan.gov.uk/Council/DataProtection-FOI-Stats/Spending-and-Finance-data.aspx) | Published supplier expenditure over GBP 500 | Open Government Licence, actual CSV download DNS blocked; exact publication timestamp for extract not established | Real extract used from November 2025 report |
+| Chesterfield Borough Council, [Payments over GBP 500](https://chesterfield.gov.uk/your-council/your-chesterfield/freedom-of-information/publication-scheme/what-we-spend-and-how-we-spend-it/payments-over-500/) | Monthly transactions, potential alternative | Listing verified; full files and licensing not independently verified | Not used |
+| Luxembourg [PCH marchés publics](https://data.public.lu/en/datasets/pch-marches-publics/) | Procurement documentation rather than verified invoice payments | Listing verified, no matched transaction file inspected | Not used |
+| [SEC Financial Statement Data Sets](https://www.sec.gov/dera/data/financial-statement-data-sets.html) | Structured financial filings, not invoice-level AP | Public listing verified, no download | Not suitable for AP duplicate testing |
+| [Berka historical Czech bank data mirror](https://github.com/dnoeth/1999_Czech_financial_dataset_Teradata) | Historical banking records, not paired corporate GL | Secondary repository verified; original licence not established | Not redistributed; synthetic matched bank/GL instead |
+
+## Actual executed source
+Contains public sector information from Wigan Council, licensed under the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/). Source PDF: https://www.wigan.gov.uk/Docs/PDF/Council/Data-Protection-FOI/Open-Data/Open-Data-2025-26/Open-Data-M08-Nov-2025-Creditor-Payments.pdf#page=91 . The report title indicates November 2025; the exact publication date is unknown. Accessed 14 Dec 2026 through indexed PDF text, not a binary download; screenshot retrieval failed. Selected source extraction line references 7195, 7197–7198 and 7211–7249 (only table rows; blank lines omitted). `source_line` is the extraction tool's text line, not a physical PDF line or invoice ID. The 40 rows were manually transcribed as structured values; no supplier identity invented. Dates and amounts reproduce the inspected rows; amount thousands separators removed, GBP added from publisher context. This is a fixed, nonrandom convenience extract of two observed dates, not a statistical sample or the full published population. No individual sensitive data deliberately added. Original PDF bytes unavailable, so the hash authenticates the local transcription only. The reported controls reconcile the extract, not the complete external source. Before publishing, independently check the source rows and licence and remove names where confidentiality requires.
+
+## Acquisition failure log
+- York HTTPS original CSV: curl exit 6 (DNS); container download failed; datastore API inaccessible via web tool.
+- Wigan full-year CSV: curl exit 6 (DNS); web tool unable to retrieve CSV. No full binary downloaded.
+- Wigan PDF: indexed structured text available; page screenshot call returned inaccessible. No original file stored.
+- No legally accessible paired actual bank and ledger dataset obtained; synthetic fixture is separately labelled.

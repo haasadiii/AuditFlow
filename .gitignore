@@ -1,0 +1,36 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.duckdb.wal
+data/raw/york_original.csv
+data/raw/york_adapter.csv
+
+# V2 original annual files / local runs (review before sharing)
+data/raw/york_*_original.csv
+outputs_york*/
+powerbi_v2/york*/
+*.partial
+*.preview.png
+# V3 large derived artifacts (historical full ZIP; regenerate locally for V3.1)
+outputs_v3/
+powerbi_v3/data/
+data/raw/york/*.csv
+
+# V3.1: local originals and generated evidence, not public release snapshots
+/data/raw/york/
+/outputs_v3/
+/outputs_v31*/
+/powerbi/data/
+/powerbi_v2/data/
+/powerbi_v3/data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.duckdb
+*.db
+*.partial
+.env
+/outputs_v4/
+/history/
+*.log.local

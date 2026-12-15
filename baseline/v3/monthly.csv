@@ -1,0 +1,25 @@
+month,rows,numeric_rows,signed_minor,positive_minor,credit_minor,invalid_rows,coverage,positive_change_pct,signed_ytd_minor,change_basis,fiscal_year,yoy_signed_change_pct
+2024-04,4443,4443,2375964376,2419421526,-43457150,0,All months observed; file controls passed,,2375964376,First month,2024,
+2024-05,5079,5079,2376276497,2462079382,-85802885,0,All months observed; file controls passed,1.7631427819246426,4752240873,Observed positive prior; not externally certified,2024,
+2024-06,4840,4840,2347169581,2397389676,-50220095,0,All months observed; file controls passed,-2.6274419286778317,7099410454,Observed positive prior; not externally certified,2024,
+2024-07,5209,5209,2219473796,2252750382,-33276586,0,All months observed; file controls passed,-6.033199168577719,9318884250,Observed positive prior; not externally certified,2024,
+2024-08,5340,5340,2334462773,2402924153,-68461380,0,All months observed; file controls passed,6.666241062477374,11653347023,Observed positive prior; not externally certified,2024,
+2024-09,4800,4800,2221350448,2285188627,-63838179,0,All months observed; file controls passed,-4.8996771643004084,13874697471,Observed positive prior; not externally certified,2024,
+2024-10,5438,5438,2532977238,2589776065,-56798827,0,All months observed; file controls passed,13.328765704556433,16407674709,Observed positive prior; not externally certified,2024,
+2024-11,5479,5479,2113692030,2165452861,-51760831,0,All months observed; file controls passed,-16.384551920708248,18521366739,Observed positive prior; not externally certified,2024,
+2024-12,5349,5349,1912822600,1971209649,-58387049,0,All months observed; file controls passed,-8.970096532616234,20434189339,Observed positive prior; not externally certified,2024,
+2025-01,5529,5529,2045857896,2081544048,-35686152,0,All months observed; file controls passed,5.597293979155027,22480047235,Observed positive prior; not externally certified,2024,
+2025-02,5485,5485,1884900527,1981322355,-96421828,0,All months observed; file controls passed,-4.814776468280623,24364947762,Observed positive prior; not externally certified,2024,
+2025-03,6104,6104,2442054474,2516874684,-74820210,0,All months observed; file controls passed,27.03004524470729,26807002236,Observed positive prior; not externally certified,2024,
+2025-04,4395,4395,1707584393,1734706527,-27122134,0,All months observed; file controls passed,-31.07696072324593,1707584393,Observed positive prior; cross-year transition,2025,-28.13089243893613
+2025-05,5152,5152,2302389937,2414975495,-112585558,0,All months observed; file controls passed,39.21521925535476,4009974330,Observed positive prior; not externally certified,2025,-3.1093418671303774
+2025-06,5448,5448,2407221975,2830222914,-423000939,0,All months observed; file controls passed,17.194684577948482,6417196305,Observed positive prior; not externally certified,2025,2.5585025677784534
+2025-07,5969,5969,2697049764,2801180325,-104130561,0,All months observed; file controls passed,-1.02615906529262,9114246069,Observed positive prior; not externally certified,2025,21.517531266226307
+2025-08,6539,6539,2624710379,2750470271,-125759892,0,All months observed; file controls passed,-1.8103102305632501,11738956448,Observed positive prior; not externally certified,2025,12.433164895879024
+2025-09,5415,5415,2238990942,2328213457,-89222515,0,All months observed; file controls passed,-15.352167898418267,13977947390,Observed positive prior; not externally certified,2025,0.7941337674063353
+2025-10,6041,6041,2879729694,2946577327,-66847633,0,All months observed; file controls passed,26.559586628143084,16857677084,Observed positive prior; not externally certified,2025,13.68952120050595
+2025-11,5771,5771,2555810635,2706498708,-150688073,0,All months observed; file controls passed,-8.147711475280762,19413487719,Observed positive prior; not externally certified,2025,20.916888492975016
+2025-12,5926,5926,2556433887,2682630085,-126196198,0,All months observed; file controls passed,-0.8819004025181321,21969921606,Observed positive prior; not externally certified,2025,33.64720215037191
+2026-01,5469,5469,2516461333,2613272566,-96811233,0,All months observed; file controls passed,-2.5854298506459927,24486382939,Observed positive prior; not externally certified,2025,23.00274314849089
+2026-02,5707,5707,2227306516,2287649416,-60342900,0,All months observed; file controls passed,-12.460359253624064,26713689455,Observed positive prior; not externally certified,2025,18.165732572899863
+2026-03,6537,6537,2839445580,2885097064,-45651484,0,All months observed; file controls passed,26.116224095414452,29553135035,Observed positive prior; not externally certified,2025,16.272819064068102

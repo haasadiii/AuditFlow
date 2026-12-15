@@ -1,0 +1,15 @@
+-- Create one measure at a time; measures are not a calculated table.
+Loaded Rows = COUNTROWS(FactTransaction)
+Signed GBP = SUM(FactTransaction[amount_gbp])
+Invalid Rows = CALCULATE([Loaded Rows],FactTransaction[invalid]=TRUE())
+Eligible Positive GBP = CALCULATE([Signed GBP],FactTransaction[invalid]=FALSE(),FactTransaction[amount_gbp]>0)
+Supplier Share = DIVIDE([Eligible Positive GBP],CALCULATE([Eligible Positive GBP],REMOVEFILTERS(DimSupplier)))
+Findings = COUNTROWS(FactException)
+Flagged Rows = DISTINCTCOUNT(FactException[transaction_id])
+Flagged Rate = DIVIDE([Flagged Rows],[Loaded Rows])
+High Findings = CALCULATE([Findings],FactException[severity]="High")
+Open Findings = CALCULATE([Findings],FactException[review_status]="Open")
+Executed Tests = CALCULATE(COUNTROWS(DimTest),DimTest[status]="Executed")
+Bank GBP Synthetic = DIVIDE(SUM(FactReconciliation[bank_minor]),100)
+GL GBP Synthetic = DIVIDE(SUM(FactReconciliation[gl_minor]),100)
+Difference GBP Synthetic = [Bank GBP Synthetic]-[GL GBP Synthetic]

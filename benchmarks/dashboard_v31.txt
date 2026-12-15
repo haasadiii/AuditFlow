@@ -1,0 +1,1 @@
+PASS: Chromium set_content desktop/mobile, 14/9 rule filter, all 3 monthly metric buttons, no page errors, no page overflow at 390px. Direct file navigation restricted by environment; content rendered without external resources.

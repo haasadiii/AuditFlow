@@ -1,0 +1,1 @@
+SELECT source_file,publisher_transaction_no,COUNT(*) AS line_count,SUM(amount_minor) AS signed_minor FROM transactions WHERE publisher_transaction_no<>'' GROUP BY source_file,publisher_transaction_no HAVING COUNT(*)>1 ORDER BY line_count DESC,source_file,publisher_transaction_no;

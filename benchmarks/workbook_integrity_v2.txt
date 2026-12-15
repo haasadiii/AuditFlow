@@ -1,0 +1,1 @@
+ZIP OK; 15 worksheets; 44 formulas; cached error cells []. Artifact engine formula values inspected: 40 rows, GBP140839.71, 20 findings, 12 executed, four zero control differences. Native Excel not executed.

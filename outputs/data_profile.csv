@@ -1,0 +1,7 @@
+field,rows,blank_rows,distinct_values
+source_line,40,0,40
+supplier,40,0,32
+date,40,0,2
+category,40,0,19
+amount,40,0,39
+currency,40,0,1
