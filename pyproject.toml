@@ -1,0 +1,43 @@
+[project]
+name = "auditflow"
+version = "4.1.0"
+description = "Transaction testing and internal-control analytics on public spending data"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Hamid Asadi" }]
+dependencies = [
+    "pandas>=2.2,<3",
+    "numpy>=1.26,<3",
+    "rapidfuzz>=3.9,<4",
+    "openpyxl>=3.1,<4",
+    "plotly>=5.24,<7",
+    "reportlab>=4,<5",
+]
+
+[project.optional-dependencies]
+dashboards = ["streamlit>=1.42,<2", "duckdb>=1.2,<2"]
+dev = ["pytest>=8,<10", "ruff>=0.6"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["auditflow*"]
+
+[tool.setuptools.package-data]
+"auditflow.app" = ["ui.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["docs"]
+
+[tool.ruff.lint]
+select = ["E9", "F"]
+ignore = ["F841"]  # a few unused locals in older report builders; removing them is not behaviour-neutral in general

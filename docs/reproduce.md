@@ -34,19 +34,19 @@ python -m pip install -r requirements-core.txt
 **Preferred:** use your original saved CSVs (including the copies in the V3 full archive). Put both in one folder, then copy/validate without overwriting existing files:
 
 ```bash
-python acquire_v31.py --from-dir /path/to/originals
+python -m auditflow.pipeline.acquire --from-dir /path/to/originals
 ```
 
 Or try official HTTPS downloads (may fail if blocked/revised):
 
 ```bash
-python acquire_v31.py
+python -m auditflow.pipeline.acquire
 ```
 
 Or manually place both exact files in `data/raw/york/` and run:
 
 ```bash
-python acquire_v31.py --check-only
+python -m auditflow.pipeline.acquire --check-only
 ```
 
 The script validates bytes, SHA-256, strict ordered schema, integer-pence controls, date/calendar and source publisher, before accepting a file. A mismatch fails closed: retrieve the exact original file from the earlier V3 archive. Do not bypass the guard or replace hashes to obtain matching results; a revised publisher dataset requires its own separate, documented release baseline. The source hash is an integrity control, not a publisher-signed authenticity proof.
@@ -54,17 +54,17 @@ The script validates bytes, SHA-256, strict ordered schema, integer-pence contro
 ## 4. Execute in order
 
 ```bash
-python run_v3.py
-python -m v3.triage
-python -m v3.bi
-python run_v31.py
-python -m v31.dashboard
+python -m auditflow.pipeline.annual
+python -m auditflow.annual.triage
+python -m auditflow.annual.bi
+python -m auditflow.pipeline.calibration
+python -m auditflow.calibration.dashboard
 python -m pytest -q
 ```
 
-The original pipeline creates `outputs_v3/` and SQLite DB; BI generates `powerbi_v3/data/` and the old Plotly dashboard. The overlay checks original hashes and the baseline fingerprints in `baseline/v3/fingerprints.json` (sorted selected transaction columns and original finding fields with canonical CSV line endings). Any disagreement fails closed rather than changing the reference baseline. Then `outputs_v31/` is created with full union/targeted/legacy High/reference evidence and routing controls. The dashboard generation regenerates `release/dashboard.html` from the calibrated outputs and frozen V3 aggregates. The default complete regression suite needs both real source files and the generated V3/V3.1 and BI outputs; the included V1 small workbook supports the original Excel structural test. Do not expect `pytest -q` to work before the data and artifacts are generated. For dataset-free legacy tests use `python -m pytest -q tests/test_auditflow.py tests/test_v2.py`.
+The original pipeline creates `outputs_v3/` and SQLite DB; BI generates `powerbi/annual/data/` and the old Plotly dashboard. The overlay checks original hashes and the baseline fingerprints in `baseline/v3/fingerprints.json` (sorted selected transaction columns and original finding fields with canonical CSV line endings). Any disagreement fails closed rather than changing the reference baseline. Then `outputs_v31/` is created with full union/targeted/legacy High/reference evidence and routing controls. The dashboard generation regenerates `release/dashboard.html` from the calibrated outputs and frozen V3 aggregates. The default complete regression suite needs both real source files and the generated V3/V3.1 and BI outputs; the included V1 small workbook supports the original Excel structural test. Do not expect `pytest -q` to work before the data and artifacts are generated. For dataset-free legacy tests use `python -m pytest -q tests/test_auditflow.py tests/test_v2.py`.
 
-To test different thresholds without overwriting default calibrated evidence, copy `config/calibration_v31.json` to a new file, document changed settings, run `python run_v31.py --config config/your_profile.json --out outputs_v31_sensitivity` and `python -m v31.dashboard --out outputs_v31_sensitivity --dest outputs_v31_sensitivity/dashboard.html`. The default integration tests assert the frozen default release; do not overwrite its outputs. Review thresholds based on accounting policy and evidence; never calibrate merely to reduce a rate. If the optional Chromium/Playwright packages are available, run `python benchmarks/check_dashboard_v31.py` (set `CHROMIUM_PATH` to browser executable path). Browser script is a separate smoke test, not part of pytest count.
+To test different thresholds without overwriting default calibrated evidence, copy `config/calibration_v31.json` to a new file, document changed settings, run `python -m auditflow.pipeline.calibration --config config/your_profile.json --out outputs_v31_sensitivity` and `python -m auditflow.calibration.dashboard --out outputs_v31_sensitivity --dest outputs_v31_sensitivity/dashboard.html`. The default integration tests assert the frozen default release; do not overwrite its outputs. Review thresholds based on accounting policy and evidence; never calibrate merely to reduce a rate. If the optional Chromium/Playwright packages are available, run `python benchmarks/check_dashboard_v31.py` (set `CHROMIUM_PATH` to browser executable path). Browser script is a separate smoke test, not part of pytest count.
 
 ## 5. Verify key results
 
