@@ -1,6 +1,6 @@
 # Actual benchmark | 14 December 2026
 
-Single measured execution of `python run_pipeline.py --backend sqlite` on the fixed 40-row real extract and 16 synthetic reconciliation records. `time.perf_counter()` wall time; includes reading, transforms, rules, synthetic matching, CSV and SQL ingestion/query exports. Does not include Python startup/import time, Excel/BI export, test execution, PDF rendering, or external download. No warmup or repeated trial, no manual comparison.
+Single measured execution of `python -m auditflow.pipeline.baseline --backend sqlite` on the fixed 40-row real extract and 16 synthetic reconciliation records. `time.perf_counter()` wall time; includes reading, transforms, rules, synthetic matching, CSV and SQL ingestion/query exports. Does not include Python startup/import time, Excel/BI export, test execution, PDF rendering, or external download. No warmup or repeated trial, no manual comparison.
 
 | Stage | Seconds |
 |---|---:|

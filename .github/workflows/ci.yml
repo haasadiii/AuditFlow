@@ -1,13 +1,57 @@
-name: AuditFlow offline QA
-on: [push, pull_request]
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      reproduce:
+        description: "Also download the two York files from the council's portal and reproduce the full pipeline"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
 jobs:
   test:
+    name: Lint and tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements-core.txt "ruff==0.16.9"
+      - name: Lint
+        run: ruff check auditflow tests benchmarks
+      - name: Check formatting
+        run: ruff format --check auditflow tests benchmarks
+      # The York source files are not committed, so the 11 real-data tests skip here.
+      - name: Tests
+        run: python -m pytest -q -rs
+
+  reproduce:
+    name: Full reproduction from the council's portal
+    if: github.event_name == 'workflow_dispatch' && inputs.reproduce
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.13'
+          python-version: "3.13"
       - run: python -m pip install -r requirements-core.txt
-      - run: python -m pytest -q tests/test_v4.py -k 'not real_controls'
-# Full 99-test real-data suite requires the exact local snapshots and regeneration; not fetched by public CI.
+      - name: Download and verify the two original files (stops if the council revised them)
+        run: python -m auditflow.pipeline.acquire
+      - name: Annual pipeline
+        run: python -m auditflow.pipeline.annual
+      - name: Calibration (checks the frozen V3 fingerprints)
+        run: python -m auditflow.pipeline.calibration
+      - name: Review app data
+        run: python -m auditflow.app.real
+      - name: All tests, none skipped
+        run: python -m pytest -q -rs
